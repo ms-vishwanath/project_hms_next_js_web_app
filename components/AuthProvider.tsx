@@ -34,7 +34,9 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
           const data = await res.json();
           setUser(data.user);
           if (pathname === '/login' || pathname === '/') {
-             router.push('/dashboard');
+             const params = new URLSearchParams(window.location.search);
+             const callbackUrl = params.get('callbackUrl');
+             router.push(callbackUrl || '/dashboard');
           }
         } else {
           // Token invalid or expired
