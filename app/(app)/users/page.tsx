@@ -131,7 +131,7 @@ export default function UsersPage() {
           </div>
           <button 
             onClick={() => setIsAddOpen(true)}
-            className="px-4 py-2 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 whitespace-nowrap"
+            className="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700 whitespace-nowrap"
           >
             Add User
           </button>
@@ -178,7 +178,7 @@ export default function UsersPage() {
                   onClick={() => setPage(i + 1)}
                   className={`w-8 h-8 flex items-center justify-center rounded-md text-sm font-medium ${
                     page === i + 1 
-                      ? 'bg-primary text-white' 
+                      ? 'bg-blue-600 text-white' 
                       : 'bg-white border text-gray-700 hover:bg-gray-50'
                   }`}
                 >
@@ -240,7 +240,7 @@ export default function UsersPage() {
                 <button 
                   type="submit" 
                   disabled={isSubmitting}
-                  className="px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 font-medium disabled:opacity-50 flex items-center gap-2"
+                  className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-medium disabled:opacity-50 flex items-center gap-2"
                 >
                   {isSubmitting ? <Spinner size="sm" color="current" /> : "Add User"}
                 </button>

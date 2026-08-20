@@ -80,7 +80,7 @@ export default function ScanPage() {
               <p className="text-lg font-medium text-gray-800">
                 Location updated to:
               </p>
-              <div className="bg-primary/10 text-primary px-4 py-2 rounded-lg font-bold text-xl my-2">
+              <div className="bg-blue-100 text-blue-600 px-4 py-2 rounded-lg font-bold text-xl my-2">
                 {roomDetails?.floor_name} - Room {roomDetails?.room_number}
               </div>
               <Button variant="primary" className="mt-4 w-full" onPress={() => router.push('/dashboard')}>
